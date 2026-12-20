@@ -1,0 +1,19 @@
+# Secrets & local configs
+.env
+*.env
+secrets.py
+config.local.*
+*.pem
+*.key
+id_rsa*
+
+# Python / OS / Editor junk
+__pycache__/
+*.pyc
+venv/
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
